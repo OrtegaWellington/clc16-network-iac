@@ -3,9 +3,9 @@ variable "env" {
   default = "prd"
 }
 
-variable "Wellington-tf" {
+variable "vpc_name" {
   type    = string
-  default = "terraform-vpc"
+  default = "wellington-tf"
 }
 
 variable "pub_subnet_1a_name" {
