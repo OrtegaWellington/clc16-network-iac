@@ -1,9 +1,9 @@
 variable "env" {
   type    = string
-  default = "hml"
+  default = "prd"
 }
 
-variable "vpc_name" {
+variable "Wellington-tf" {
   type    = string
   default = "terraform-vpc"
 }
